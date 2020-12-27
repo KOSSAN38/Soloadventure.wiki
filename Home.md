@@ -14,12 +14,12 @@ Eftersom att det inte var ett sånt stort projekt och instruktionerna fanns reda
 Jag är så nära på få min sida att funka, det enda som inte funkar är länkarna till nästa fråga i databasen. Annars är det bara design och lägga in allt i databasen som behövs på hemsidan.
 
 ## Positivt
-Allt gick relativt bra, att länka databasen till hemsidan var klurigt men det funkar nu. 
+Allt gick relativt bra, jag tyckte det var ett roligt projekt att hålla på med men också lite svårt med att hålla på med databasen till hemsidan. Planeringen var ganska enkelt, började läsa på den fula ankungen och gjorde några frågor med olika svar i draw.io, detta gjorde jag typ 2-3 lektioner innan jag faktiskt började koda. Att designa i figma gick väldigt snabbt och enkelt så det var något som definitivt gick bra. 
 
 ## Negativt
-Hann inte göra klart allt, designa och lägga in all story i databasen, hade lite för svårt att länka det och jag jobbar långsamt.
+Det som gick lite sämre var att jag hann inte göra klart allt frontend och designa hemsidan, jag spenderade mycket tid bara att försöka förstå koden sedan skriva lite. Sedan att lägga in all story i databasen var ett lite mindre problem men det var ju inte det vi fokuserade på detta projekt. Jag hade lite för svårt att länka ihop databasen med koden eftersom att det var både rörigt i min kod och att jag inte visste helt vad jag skulle göra/skriva, men det löstes genom att bara fråga om hjälp med det. 
 
 ## Sammanfattning
-Det gick ok, om jag hade haft en till lektion så hade jag nog hunnit allt men nu hade jag inte det. Jobba mer hemma men hade så många andra uppgifter, det är lite svårt att förstå när du jobbar hemma och jag blev sjuk dessutom. 
+Det gick ok, om jag hade haft en till lektion så hade jag nog hunnit allt men nu hade jag inte det. Jag kunde ha jobbat mer hemma men hade så många andra uppgifter samt att jag inte förstod koden så något jag vill lära mig mer om är hur jag ska skriva kod samt hur jag ska tänka för jag känner att det inte sitter riktigt, det är lite svårt att förstå när du jobbar hemma. 
 
 
